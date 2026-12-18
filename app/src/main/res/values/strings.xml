@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">KLASH COACH</string>
+    <string name="accessibility_service_desc">Detects Volume Up + Down to toggle KLASH COACH MINI over Dream League Soccer.</string>
+    <string name="channel_coach_name">KLASH COACH Service</string>
+    <string name="channel_coach_desc">Active status and screen capture notifications for KLASH COACH.</string>
+    <string name="status_active">ACTIVE</string>
+    <string name="status_watching">WATCHING</string>
+    <string name="status_analysing">ANALYSING</string>
+    <string name="status_paused">PAUSED</string>
+    <string name="status_stopped">STOPPED</string>
+</resources>
