@@ -1,0 +1,3 @@
+-keep class com.klashworld.coach.** { *; }
+-keep class * extends androidx.room.RoomDatabase
+-dontwarn com.google.mlkit.**
